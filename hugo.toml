@@ -70,22 +70,30 @@ enableRobotsTXT = true
 
 [menus]
   [[menus.main]]
-    name = "Listicles"
-    url = "/listicles/"
+    name = "AI Agents"
+    url = "/ai-agents/"
     weight = 1
+  [[menus.main]]
+    name = "SaaS Products"
+    url = "/saas-products/"
+    weight = 2
+  [[menus.main]]
+    name = "Blog"
+    url = "/blog/"
+    weight = 3
   [[menus.main]]
     name = "Categories"
     url = "/categories/"
-    weight = 2
+    weight = 4
   [[menus.main]]
     name = "Methodology"
     url = "/methodology/"
-    weight = 3
+    weight = 5
   [[menus.main]]
     name = "Team"
     url = "/team/"
-    weight = 4
+    weight = 6
   [[menus.main]]
     name = "About"
     url = "/about/"
-    weight = 5
+    weight = 7
