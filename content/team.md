@@ -30,7 +30,3 @@ AI Agents Digest applies that view to the eleven business functions it covers, f
 The site is built around one question: which AI agent fits a specific business job, and what it can and cannot do.
 
 Each function has its own category, so readers can go straight to the area they work in.
-
-[Add specific, confirmed examples of past work here, such as the kinds of companies or AI projects she has led. Do not publish details that aren't verified.]
-
-[Add any certifications, speaking or publications here, if they apply and can be verified.]
