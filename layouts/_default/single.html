@@ -8,9 +8,11 @@
   <article>
     <h1>{{ .Title }}</h1>
     {{ with .Date }}<p class="meta">Published {{ .Format "2 January 2006" }}</p>{{ end }}
+    {{ with .Params.author }}<p class="meta">By {{ . }}. <a href="{{ "/team/" | relURL }}">About the team</a></p>{{ end }}
     {{ with .Params.pricesCheckedOn }}<p class="meta">Prices last checked {{ dateFormat "2 January 2006" . }}</p>{{ end }}
     {{ .Content }}
     <p class="back"><a href="{{ "/ai-agents/" | relURL }}">&larr; All AI agent guides</a></p>
+    <p class="back"><a href="#top">Back to top</a></p>
   </article>
 </div>
 {{ end }}

@@ -2,6 +2,7 @@
 title: "Best AI Agents for Finance Teams in 2027: Compared by Team Size, Use Case and Budget"
 description: "Compare eight AI agents for finance teams on price, features, integrations, security and setup, using vendor pages read on December 31, 2026."
 date: 2026-12-31
+author: Priyanka
 pricesCheckedOn: 2026-12-31
 draft: false
 categories: ["AI Agents for Finance"]
@@ -142,7 +143,7 @@ A feature list tells you what a vendor claims. A live example on your own data t
 
 We ranked the eight tools 1 to 8 on each criterion, using the pages we read. We multiplied each position by its weight and added the totals. The lowest total ranks first. These positions are our judgement from the pages, not a score. Which tool comes first? Ramp does, and Stampli comes last. Don't read the order as a verdict on the whole category.
 
-### Ramp
+### [Ramp](https://ramp.com/pricing)
 
 **Best for card, spend and AP on one platform.** G2 rating: not read. Review count: not read. Date read: December 31, 2026.
 
@@ -188,7 +189,7 @@ Watch-outs:
 
 Reviews: we didn't count what reviewers complain about, because G2 and Capterra blocked our reads.
 
-### Planful
+### [Planful](https://planful.com/)
 
 **Best for planning and close in one system.** G2 rating: not read. Review count: not read. Date read: December 31, 2026.
 
@@ -277,7 +278,7 @@ Watch-outs:
 
 Reviews: we didn't count what reviewers complain about, because G2 and Capterra blocked our reads.
 
-### Trovata
+### [Trovata](https://trovata.io/pricing)
 
 **Best for treasury and cash visibility.** G2 rating: not read. Review count: not read. Date read: December 31, 2026.
 
@@ -322,7 +323,7 @@ Watch-outs:
 
 Reviews: we didn't count what reviewers complain about, because G2 and Capterra blocked our reads.
 
-### Vic.ai
+### [Vic.ai](https://www.vic.ai/how-it-works)
 
 **Best for invoice processing and AP.** G2 rating: not read. Review count: not read. Date read: December 31, 2026.
 
@@ -366,7 +367,7 @@ Watch-outs:
 
 Reviews: we didn't count what reviewers complain about, because G2 and Capterra blocked our reads.
 
-### Aqqrue
+### [Aqqrue](https://aqqrue.com/)
 
 **Best for small accounting firms and solo bookkeepers.** G2 rating: not read. Review count: not read. Date read: December 31, 2026.
 
@@ -412,7 +413,7 @@ Watch-outs:
 
 Reviews: we didn't count what reviewers complain about, because G2 and Capterra blocked our reads.
 
-### BlueCopa
+### [BlueCopa](https://www.bluecopa.com/)
 
 **Best for reconciliation in high-volume businesses.** G2 rating: not read. Review count: not read. Date read: December 31, 2026.
 
