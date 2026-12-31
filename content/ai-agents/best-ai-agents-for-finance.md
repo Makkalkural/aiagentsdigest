@@ -75,6 +75,17 @@ By budget:
 
 Budget decides the first cut, not the final pick. Don't skip the cost columns, because they're where the surprises hide. Ramp's Plus price leaves out the platform fee, and its page doesn't give that fee an amount. That means the true Ramp total is higher than the table shows.
 
+By team type:
+
+| Team type | Best pick | Why | Starting price |
+|---|---|---|---|
+| Small accounting or bookkeeping firm | Aqqrue | Built for accounting firms, with close checklist import and QuickBooks Online sync | $299 a month (Solo) |
+| In-house team that wants to start small | Ramp | Free plan and Plus plan both listed, with cards, expenses and bill pay | Free, or $15 per user per month on Plus |
+| Treasury team | Trovata | Cash positioning and forecasts; the Base Package covers one bank and 100 accounts | $24,000 a year, flat |
+| FP&A team across many systems | Datarails | Connects to more than 600 systems and data sources | Quote only |
+| Planning and close team | Planful | Planning and close in one system | No price shown |
+| Accounts payable team | Vic.ai | Invoice capture, PO matching and Autopilot for coding and approvals | No price shown |
+
 ## How we evaluate AI agents for finance vendors
 
 We built the shortlist from public pages, mainly vendor sites and industry guides. For each vendor, we read the pricing, product, integration, trust and security, and setup pages. We checked each page's date and whether the vendor wrote it.

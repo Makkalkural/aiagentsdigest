@@ -4,7 +4,8 @@
   var labels = [
     { key: 'Team size', start: 'By team size' },
     { key: 'Use case', start: 'By use case' },
-    { key: 'Budget', start: 'By budget' }
+    { key: 'Budget', start: 'By budget' },
+    { key: 'Team type', start: 'By team type' }
   ];
   var groups = labels.map(function () { return []; });
   var node = h2.nextElementSibling, current = -1;
