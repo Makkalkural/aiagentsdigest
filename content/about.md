@@ -11,6 +11,6 @@ AI Agents Digest helps business teams find AI agents that fit a specific job. We
 
 **How we earn money:** AI Agents Digest earns revenue through affiliate commissions and sponsored placements from software vendors. We disclose these relationships on every page where they apply, and we don't let them decide which tools are recommended. See our [Methodology](/methodology/).
 
-**Corrections:** If a tool, price or claim here is wrong, contact us at [contact address] and we'll update it and note the change.
+**Corrections:** If a tool, price or claim here is wrong, contact us at priyankab2btech@gmail.com and we'll update it and note the change.
 
-**Contact:** [Add a contact email or form.]
+**Contact:** priyankab2btech@gmail.com

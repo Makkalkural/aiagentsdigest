@@ -7,6 +7,6 @@ description: "Who writes and checks AI Agents Digest, and what they have worked 
 
 **Role:** Founder
 
-[Add two or three sentences on your experience with business software, AI tools or the functions this site covers. Only include what is true.]
+Priyanka has 15 years of experience in B2B, including work with companies such as Infosys, IBM and TCS. She has helped several SaaS companies scale their AI function, and currently consults for more than 15 companies on their AI journey.
 
-**Contact:** [Add a contact form or a dedicated site address. Don't use a personal address.]
+**Contact:** priyankab2btech@gmail.com
