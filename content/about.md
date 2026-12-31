@@ -9,7 +9,7 @@ AI Agents Digest helps business teams find AI agents that fit a specific job. We
 
 **Who it's for:** operators, team leads and founders who need to decide which AI agent to try first, and what it can and can't do.
 
-**How we're funded:** [Choose and state how the site earns money, e.g. affiliate links, display ads or sponsorships. Leave this placeholder until that's decided.]
+**How we earn money:** AI Agents Digest earns revenue through affiliate commissions and sponsored placements from software vendors. We disclose these relationships on every page where they apply, and we don't let them decide which tools are recommended. See our [Methodology](/methodology/).
 
 **Corrections:** If a tool, price or claim here is wrong, contact us at [contact address] and we'll update it and note the change.
 

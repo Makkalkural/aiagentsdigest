@@ -40,7 +40,10 @@ Pages are not published until these checks are done. The date of each check is r
 
 ## Commercial relationships
 
-[State here whether any listed tool pays us or whether we earn affiliate commission on it, and how that is labelled on the page. Keep this statement true for every list.]
+- We earn affiliate commissions when a reader buys through some of our links, and we accept sponsored placements from software vendors.
+- Every page where a commercial relationship applies carries a disclosure near the top, and affiliate or sponsored links are marked as such.
+- A commercial relationship does not change a tool's position in a ranking, and a tool can't buy its way onto a list.
+- We do not sell guest posts or paid backlinks.
 
 ## Corrections
 
