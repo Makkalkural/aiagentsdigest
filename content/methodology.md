@@ -13,8 +13,8 @@ description: "How AI Agents Digest chooses, checks and ranks the AI agent tools 
 
 ## How we check a tool
 
-- We sign up or request access, and use the tool ourselves on a task typical for that function.
-- We record the date, the plan we used and what we actually did.
+- Our team tests each tool hands-on on a task typical for that function, and we note who tested it.
+- Prices and plan details come from the vendor's own pages, and we note the date they were checked.
 - We only write that a tool was tested or used if it was, and we describe the test in the listing.
 - We list anything we did not test, for example a feature we could not access or a plan we did not buy.
 
