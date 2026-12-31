@@ -95,7 +95,7 @@ article code { font-size: .9em; background: var(--wash); padding: .1em .3em; bor
 html { scroll-padding-top: 5rem; }
 .skip-link { position: absolute; left: .75rem; top: -3rem; background: var(--ink); color: var(--paper); padding: .5rem .8rem; border-radius: 6px; z-index: 20; }
 .skip-link:focus { top: .75rem; }
-a:focus-visible, .card a:focus-visible, .menu-toggle:focus-visible, .skip-link:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+a:focus-visible, .card a:focus-visible, .menu-toggle:focus-visible, .skip-link:focus-visible, .table-wrap:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
 .card { border-color: #7d8393; background: var(--paper); }
 .card-title { font-size: 1.05rem; margin: 0 0 .3rem; }
 .card-title a { color: var(--ink); }
