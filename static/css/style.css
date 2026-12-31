@@ -111,6 +111,10 @@ a:focus-visible, .card a:focus-visible, .menu-toggle:focus-visible, .skip-link:f
   .site-header.open .nav-links { max-height: calc(100vh - 4rem); overflow-y: auto; }
 }
 article table, .table-wrap table { display: table; }
+@media (max-width: 760px) {
+  article table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; white-space: nowrap; }
+  article th, article td { white-space: nowrap; }
+}
 .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1rem 0 1.5rem; }
 .table-wrap table { margin: 0; }
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
