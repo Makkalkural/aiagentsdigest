@@ -10,7 +10,7 @@
     {{ $term := $.Site.Taxonomies.categories.Get .name }}
     {{ if $term }}
     <li>
-      <a href="{{ (printf "categories/%s/" .slug) | relURL }}">{{ .name }}</a>
+      <a href="{{ (printf "categories/%s/" (urlize .name)) | relURL }}">{{ .name }}</a>
       <p>{{ .description }}</p>
     </li>
     {{ end }}

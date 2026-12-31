@@ -1,31 +1,47 @@
 ---
 title: "Methodology"
-description: "How AI Agents Digest chooses, tests and ranks the tools in its listicles."
+description: "How AI Agents Digest chooses, checks and ranks the AI agent tools in its listicles."
 ---
 
-**Status: draft. Replace every bracketed item with your real process before publishing.**
+**Status: draft. This page describes how we will work. Only publish it once each step is actually done for the tools on the page.**
 
-## How we pick tools
+## How a tool gets on a list
 
-[Describe how a tool gets on the list, e.g. public availability, active development, and relevance to the category.]
+- It is an AI agent product or service that a team can sign up for, or a tool with a public trial or demo.
+- It fits the function the list covers, such as procurement or QA testing.
+- It is still available and actively maintained when we check it.
 
-## How we test
+## How we check a tool
 
-[Describe what you actually do with each tool, e.g. sign-up, a set test task, and the date you tested it.]
+- We sign up or request access, and use the tool ourselves on a task typical for that function.
+- We record the date, the plan we used and what we actually did.
+- We only write that a tool was tested or used if it was, and we describe the test in the listing.
+- We list anything we did not test, for example a feature we could not access or a plan we did not buy.
 
 ## How we rank
 
-[Describe the criteria and their weights, e.g. ease of use, price for the typical user, and output quality on the test task.]
+- Each list states its ranking criteria, for example setup effort, price for a small team, and output quality on our test task.
+- Rankings are our judgement from the checks above. We don't rank a tool higher because of a commercial relationship.
 
-## Pricing and accuracy
+## How we check our own pages
 
-[Describe how and when prices are checked, and how corrections are handled.]
+Before a page goes live, we:
 
-## Our standards
+- read every page and every link to confirm it works;
+- check the layout on a phone-sized screen;
+- confirm that every price, date and claim has a source or a date, and that unverified items are marked as placeholders.
 
-- We do not sell guest posts or paid links. There is no "Write for Us" page.
-- We only say a tool was tested if we tested it, and we state what we did.
+Pages are not published until these checks are done. The date of each check is recorded in the page's update note.
 
-## Affiliate links
+## Prices and facts
 
-[State whether any links earn commission and whether that affects ranking. Our answer must be true.]
+- Prices are checked on the date shown, and we note that date on the page.
+- If a vendor changes a price or feature, we update the page and add the change date.
+
+## Commercial relationships
+
+[State here whether any listed tool pays us or whether we earn affiliate commission on it, and how that is labelled on the page. Keep this statement true for every list.]
+
+## Corrections
+
+If you spot an error, tell us through the contact address on the About page. We fix confirmed errors and note the correction date.

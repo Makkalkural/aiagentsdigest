@@ -14,19 +14,59 @@ enableRobotsTXT = true
   category = "categories"
 
 [[params.categories]]
-  name = "AI Agents"
-  slug = "ai-agents"
-  description = "Agent platforms, frameworks and tools for building autonomous AI workflows."
+  name = "AI Agents for Procurement"
+  slug = "ai-agents-procurement"
+  description = "AI agents for sourcing, supplier management, purchase orders and spend control."
 
 [[params.categories]]
-  name = "LLM Tools"
-  slug = "llm-tools"
-  description = "Model APIs, evaluation, observability and developer tools for LLM apps."
+  name = "AI Agents for Finance"
+  slug = "ai-agents-finance"
+  description = "AI agents for accounting, reconciliation, forecasting and financial reporting."
 
 [[params.categories]]
-  name = "AI SaaS"
-  slug = "ai-saas"
-  description = "AI-powered software for marketing, sales, support and operations."
+  name = "AI Agents for Marketing"
+  slug = "ai-agents-marketing"
+  description = "AI agents for content, campaigns, SEO, lead generation and analytics."
+
+[[params.categories]]
+  name = "AI Agents for Cybersecurity"
+  slug = "ai-agents-cybersecurity"
+  description = "AI agents for threat detection, incident response and security operations."
+
+[[params.categories]]
+  name = "AI Agents for Enterprise"
+  slug = "ai-agents-enterprise"
+  description = "AI agents for company-wide workflows, internal operations and knowledge management."
+
+[[params.categories]]
+  name = "AI Agents for Healthcare"
+  slug = "ai-agents-healthcare"
+  description = "AI agents for clinical documentation, scheduling, billing and patient operations."
+
+[[params.categories]]
+  name = "AI Agents for HR"
+  slug = "ai-agents-hr"
+  description = "AI agents for recruiting, onboarding, employee support and people operations."
+
+[[params.categories]]
+  name = "AI Agents for Logistics"
+  slug = "ai-agents-logistics"
+  description = "AI agents for shipping, warehouse operations, route planning and supply chain tracking."
+
+[[params.categories]]
+  name = "AI Agents for Project Management"
+  slug = "ai-agents-project-management"
+  description = "AI agents for planning, task tracking, status reporting and resource management."
+
+[[params.categories]]
+  name = "AI Agents for QA Testing"
+  slug = "ai-agents-qa-testing"
+  description = "AI agents for generating, running and maintaining software tests."
+
+[[params.categories]]
+  name = "AI Agents for Video Editing"
+  slug = "ai-agents-video-editing"
+  description = "AI agents for editing, captioning, clipping and producing video."
 
 [menus]
   [[menus.main]]
