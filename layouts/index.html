@@ -1,30 +1,47 @@
 {{ define "main" }}
 <section class="hero">
-  <h1>{{ .Site.Title }}</h1>
-  <p>{{ .Site.Params.description }}</p>
+  <div class="wrap">
+    <p class="eyebrow">Guides for business teams</p>
+    <h1>Find the AI agent that fits your job.</h1>
+    <p class="lead">{{ .Site.Params.description }}</p>
+  </div>
 </section>
 
-<h2>Browse by category</h2>
-<ul class="category-grid">
-  {{ range .Site.Params.categories }}
-    {{ $term := $.Site.Taxonomies.categories.Get .name }}
-    {{ if $term }}
-    <li>
-      <a href="{{ (printf "categories/%s/" (urlize .name)) | relURL }}">{{ .name }}</a>
-      <p>{{ .description }}</p>
-    </li>
+<div class="wrap">
+  <div class="section-head">
+    <h2>Browse by function</h2>
+  </div>
+  <ul class="cards">
+    {{ range .Site.Params.categories }}
+      {{ $term := $.Site.Taxonomies.categories.Get .name }}
+      {{ if $term }}
+      <li>
+        <a class="card" href="{{ (printf "categories/%s/" (urlize .name)) | relURL }}">
+          <strong>{{ .name }}</strong>
+          <p>{{ .description }}</p>
+        </a>
+      </li>
+      {{ end }}
     {{ end }}
-  {{ end }}
-</ul>
+  </ul>
 
-<h2>Latest AI agent guides</h2>
-<ul class="post-list">
-  {{ range first 10 (where .Site.RegularPages "Section" "ai-agents") }}
+  <div class="section-head">
+    <h2>Latest AI agent guides</h2>
+    <a href="{{ "/ai-agents/" | relURL }}">All guides</a>
+  </div>
+  {{ $latest := where .Site.RegularPages "Section" "ai-agents" }}
+  {{ if $latest }}
+  <ul class="post-list">
+    {{ range first 10 $latest }}
     <li>
-      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-      <span class="meta">{{ .Date.Format "2 Jan 2006" }}</span>
+      <a class="title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      {{ with .Date }}<span class="meta"> · {{ .Format "2 Jan 2006" }}</span>{{ end }}
       <p>{{ .Description }}</p>
     </li>
+    {{ end }}
+  </ul>
+  {{ else }}
+  <p class="empty">No guides published yet.</p>
   {{ end }}
-</ul>
+</div>
 {{ end }}

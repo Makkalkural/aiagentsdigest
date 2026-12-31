@@ -1,13 +1,21 @@
 {{ define "main" }}
-<h1>{{ .Title }}</h1>
-{{ .Content }}
-<ul class="post-list">
-  {{ range .Pages }}
+<div class="wrap read">
+  <h1 class="page-title">{{ .Title }}</h1>
+  {{ with .Description }}<p class="page-lede">{{ . }}</p>{{ end }}
+  {{ .Content }}
+  {{ $pages := .Pages }}
+  {{ if $pages }}
+  <ul class="post-list">
+    {{ range $pages }}
     <li>
-      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-      {{ with .Date }}<span class="meta">{{ .Format "2 Jan 2006" }}</span>{{ end }}
+      <a class="title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      {{ with .Date }}<span class="meta"> · {{ .Format "2 Jan 2006" }}</span>{{ end }}
       <p>{{ .Description }}</p>
     </li>
+    {{ end }}
+  </ul>
+  {{ else }}
+  <p class="empty">Nothing published here yet.</p>
   {{ end }}
-</ul>
+</div>
 {{ end }}

@@ -1,5 +1,14 @@
 <footer class="site-footer">
-  <div class="container">
-    <p>&copy; {{ now.Year }} {{ .Site.Title }}. Some links may be affiliate links; we label them where they appear.</p>
+  <div class="wrap cols">
+    <div>
+      <strong>AI Agents Digest</strong>
+      <p>&copy; {{ now.Year }}. Some links are affiliate or sponsored links, and we label them on the page.</p>
+    </div>
+    <nav aria-label="Trust">
+      <a href="{{ "/methodology/" | relURL }}">Methodology</a>
+      <a href="{{ "/team/" | relURL }}">Team</a>
+      <a href="{{ "/about/" | relURL }}">About</a>
+      <a href="{{ "/about/" | relURL }}">Corrections</a>
+    </nav>
   </div>
 </footer>
