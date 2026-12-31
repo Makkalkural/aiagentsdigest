@@ -17,7 +17,10 @@
     if (current >= 0) groups[current].push(node);
     node = node.nextElementSibling;
   }
-  if (groups.some(function (g) { return g.length === 0; })) return;
+  if (groups.some(function (g) { return g.length === 0; })) {
+    console.warn('Filter tabs not built: a section label changed.');
+    return;
+  }
 
   var bar = document.createElement('div');
   bar.className = 'filter-tabs';
@@ -36,6 +39,8 @@
       var n = null;
       if (e.key === 'ArrowRight') n = (idx + 1) % labels.length;
       if (e.key === 'ArrowLeft') n = (idx - 1 + labels.length) % labels.length;
+      if (e.key === 'Home') n = 0;
+      if (e.key === 'End') n = labels.length - 1;
       if (n !== null) { e.preventDefault(); buttons[n].focus(); show(n); }
     });
     bar.appendChild(b);
@@ -62,6 +67,7 @@
       b.classList.toggle('on', on);
     });
     panels.forEach(function (p, i) { p.hidden = i !== idx; });
+    if (history.replaceState) history.replaceState(null, '', '#' + labels[idx].key.toLowerCase().replace(/ /g, '-'));
   }
   show(0);
 })();

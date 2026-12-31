@@ -16,6 +16,7 @@
     wrap.setAttribute('tabindex', '0');
     wrap.setAttribute('role', 'region');
     wrap.setAttribute('aria-label', label);
+    table.querySelectorAll('thead th, tr:first-child th').forEach(function (th) { th.setAttribute('scope', 'col'); });
     table.parentNode.insertBefore(wrap, table);
     wrap.appendChild(table);
   });
