@@ -147,6 +147,8 @@ We ranked the eight tools 1 to 8 on each criterion, using the pages we read. We 
 
 **Best for card, spend and AP on one platform.** G2 rating: not read. Review count: not read. Date read: December 31, 2026.
 
+**Price:** Plus is $75 a month at 5 seats, $150 at 10 and $375 at 25, before the platform fee.
+
 Ramp ranks first because its pricing is the easiest to check, and its setup is described as taking days. That's a strong combination for a finance team that wants to start small. Its pricing FAQ says it issues unlimited cards at no extra cost. Its product page covers cards, expenses, accounts payable, travel, procurement, accounting automation, budgets and reporting. Its security page names SOC 2 Type II and PCI standards.
 
 Pick it if you want one platform for cards, expenses and bill pay, and you want to start on the free plan. Skip it if you need a planning or cash tool first, because its product list doesn't include forecasting or cash positioning.
@@ -193,6 +195,8 @@ Reviews: we didn't count what reviewers complain about, because G2 and Capterra 
 
 **Best for planning and close in one system.** G2 rating: not read. Review count: not read. Date read: December 31, 2026.
 
+**Price:** Not published.
+
 Planful ranks second, and it's the first pick if planning matters most. Its homepage lists an AI Analyst, a planner and an MCP server. Its trust page names ISO 27001, ISO 27701, SOC 1 Type 2 and SOC 2 Type 2.
 
 Pick it if you plan, forecast and close in one system and want named certifications. Skip it if you need a price before a sales call, because its site shows none.
@@ -236,6 +240,8 @@ Reviews: we didn't count what reviewers complain about, because G2 and Capterra 
 ### Datarails
 
 **Best for FP&A teams that consolidate and forecast across many systems.** G2 rating: not read. Review count: not read. Date read: December 31, 2026.
+
+**Price:** Not published on the page we read; its tiers are quote only.
 
 Datarails ranks third. Its integration list is the longest we read, with more than 600 systems and data sources. Its trust center lists SOC 1 Type II and SOC 2 Type II reports.
 
@@ -282,6 +288,8 @@ Reviews: we didn't count what reviewers complain about, because G2 and Capterra 
 
 **Best for treasury and cash visibility.** G2 rating: not read. Review count: not read. Date read: December 31, 2026.
 
+**Price:** $24,000 a year, flat, for one bank and up to 10 users.
+
 Trovata ranks fourth. Its pricing page shows a flat annual price. Its security page says data stays in the US, and it lists AES-256 encryption at rest and SAML 2.0 single sign-on.
 
 Pick it if you need cash positioning and forecasts across many banks and entities. Skip it if you need a price for more than 10 users, because those need a quote.
@@ -327,6 +335,8 @@ Reviews: we didn't count what reviewers complain about, because G2 and Capterra 
 
 **Best for invoice processing and AP.** G2 rating: not read. Review count: not read. Date read: December 31, 2026.
 
+**Price:** Not published.
+
 Vic.ai ranks fifth. It is focused on accounts payable, and its how-it-works page describes Autopilot as handling data extraction, coding and approvals. Its trust page lists SOC 1 Type II and SOC 2 Type II, and it follows an ISO 27001 framework.
 
 Pick it if invoice processing is your main problem and you want an agent for invoice capture and approvals. Skip it if you need a price or a fast go-live, because its page says setup takes about 12 weeks and shows no price.
@@ -370,6 +380,8 @@ Reviews: we didn't count what reviewers complain about, because G2 and Capterra 
 ### [Aqqrue](https://aqqrue.com/)
 
 **Best for small accounting firms and solo bookkeepers.** G2 rating: not read. Review count: not read. Date read: December 31, 2026.
+
+**Price:** $599 a month at 5 users, $849 at 10 and $1,599 at 25.
 
 Aqqrue ranks sixth. It is built for accounting firms, not in-house finance teams, and its pages say so. It shows three tiers with prices, and Enterprise is custom, and its security page lists SOC 2 Type II, ISO 27001, GDPR and HIPAA.
 
@@ -417,6 +429,8 @@ Reviews: we didn't count what reviewers complain about, because G2 and Capterra 
 
 **Best for reconciliation in high-volume businesses.** G2 rating: not read. Review count: not read. Date read: December 31, 2026.
 
+**Price:** Not published.
+
 BlueCopa ranks seventh. Its product covers reconciliation, close, reporting, payables and receivables, and it connects to more than 200 systems. Its security page names SOC 2 Type II, ISO 27001:2022, GDPR and CCPA.
 
 Pick it if you process many transactions and want reconciliation at scale. Skip it if you need a published price, because none is shown, or if you need a confirmed US office, because its pages don't state one.
@@ -460,6 +474,8 @@ Reviews: we didn't count what reviewers complain about, because G2 and Capterra 
 ### Stampli
 
 **Best for AP teams with complex ERPs.** G2 rating: not read. Review count: not read. Date read: December 31, 2026.
+
+**Price:** Not published.
 
 Stampli ranks last of the eight. Its strength is breadth: its ERP page names more than 70 systems, including Oracle, Sage Intacct, NetSuite, Dynamics 365, SAP S/4HANA and Workday. Its about page gives a Mountain View, California headquarters.
 
