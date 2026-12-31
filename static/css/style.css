@@ -1,24 +1,25 @@
 :root {
-  --ink: #15171c;
-  --ink-soft: #4a4f5c;
-  --muted: #6b7180;
+  --ink: #0d0d0d;
+  --ink-soft: #282828;
+  --muted: #6b6b6b;
   --paper: #ffffff;
-  --wash: #f6f7fa;
-  --line: #e3e6ee;
-  --brand: #1f4fd1;
-  --brand-ink: #173aa0;
-  --accent: #0f9d7a;
-  --radius: 10px;
+  --wash: #f6f6f1;
+  --line: #d9d5c9;
+  --brand: #0cc6f1;
+  --brand-ink: #0d0d0d;
+  --accent: #0cc6f1;
+  --cyan-soft: #b6e6f2;
+  --radius: 12px;
   --max: 1040px;
   --read: 720px;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--paper); }
+body { margin: 0; font: 17px/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--paper); }
 img, svg { max-width: 100%; }
-a { color: var(--brand); text-decoration: none; }
+a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--brand); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 a:hover { text-decoration: underline; }
-h1, h2, h3 { line-height: 1.2; letter-spacing: -0.01em; margin: 0 0 .5em; }
+h1, h2, h3 { font-family: Fraunces, Georgia, serif; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; margin: 0 0 .5em; }
 h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); }
 h2 { font-size: 1.45rem; margin-top: 2.2rem; }
 h3 { font-size: 1.15rem; }
@@ -30,7 +31,7 @@ p { margin: 0 0 1em; }
 .site-header { position: sticky; top: 0; z-index: 10; background: var(--paper); border-bottom: 1px solid var(--line); }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 64px; }
 .brand { font-weight: 800; color: var(--ink); font-size: 1.1rem; letter-spacing: -0.01em; }
-.brand span { color: var(--brand); }
+.brand span { color: var(--ink); box-shadow: inset 0 -0.35em 0 var(--brand); }
 .nav-links { display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; }
 .nav-links a { color: var(--ink-soft); font-size: .95rem; padding: .35rem 0; border-bottom: 2px solid transparent; }
 .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--brand); text-decoration: none; }

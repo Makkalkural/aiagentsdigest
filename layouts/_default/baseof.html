@@ -15,6 +15,9 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="color-scheme" content="light dark">
   {{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" title="AI Agents Digest" href="{{ .RelPermalink }}">{{ end }}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
   <script src="{{ "js/menu.js" | relURL }}" defer></script>
   <script src="{{ "js/tables.js" | relURL }}" defer></script>
