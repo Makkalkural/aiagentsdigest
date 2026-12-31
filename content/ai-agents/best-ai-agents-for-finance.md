@@ -177,7 +177,7 @@ Reviews: we didn't count what reviewers complain about, because G2 and Capterra 
 
 **Best for planning and close in one system.** G2 rating: not read. Review count: not read. Date read: December 31, 2026.
 
-Planful ranks second, and it's the first pick if planning matters most. Its homepage lists an AI Analyst, a planner and an MCP server. Its trust page names the widest set of certifications we read, including ISO 27001, ISO 27701, SOC 1 Type 2 and SOC 2 Type 2.
+Planful ranks second, and it's the first pick if planning matters most. Its homepage lists an AI Analyst, a planner and an MCP server. Its trust page names ISO 27001, ISO 27701, SOC 1 Type 2 and SOC 2 Type 2.
 
 Pick it if you plan, forecast and close in one system and want named certifications. Skip it if you need a price before a sales call, because its site shows none.
 
