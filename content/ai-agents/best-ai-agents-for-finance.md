@@ -47,27 +47,27 @@ Team size and budget change the answer more than any feature list, and you'll se
 
 By team size and situation:
 
-| Situation | Best pick | Why | Cost at that size |
+| Situation | Best pick | Why | Cost at that size (USD) |
 |---|---|---|---|
 | One to five people, card and AP | Ramp | Free plan and Plus plan both listed | Free, or $75 a month at 5 seats on Plus before the platform fee |
 | Small accounting firm, five to ten users | Aqqrue | Team plan includes 5 users and up to 40 entities | $599 a month at 5 users, $849 at 10 |
-| Mid-size finance team, planning | Planful | Names 1500+ customers and a four-week average go-live | No price shown |
+| Mid-size finance team, planning | Planful | Names 1500+ customers and a four-week average go-live | Not published |
 | Large treasury team | Trovata | Base covers 1 bank, 100 accounts and 10 users | $24,000 a year, flat |
 
 Three of the eight vendors show a price you can compare before a sales call.
 
 By use case:
 
-| Use case | Best pick | Why | Cost at 10 seats |
+| Use case | Best pick | Why | Cost at 10 seats (USD) |
 |---|---|---|---|
 | Card spend and bills | Ramp | Corporate cards, expense and AP on one platform | $150 a month on Plus, before the platform fee |
 | Cash and treasury | Trovata | Cash positioning, forecasts and reconciliation listed | $24,000 a year, flat |
-| Invoice processing | Vic.ai | Invoice capture, PO matching and Autopilot | No price shown |
+| Invoice processing | Vic.ai | Invoice capture, PO matching and Autopilot | Not published |
 | Close and reconciliation for accounting work | Aqqrue | Close checklist import and reconciliations listed | $849 a month at 10 users |
 
 By budget:
 
-| Budget | Best pick | Why | Cost |
+| Budget | Best pick | Why | Cost (USD) |
 |---|---|---|---|
 | Free to start | Ramp | Free plan at $0 per user | $0 |
 | Up to $299 a month | Aqqrue | Solo plan for one user and up to 15 entities | $299 a month |
@@ -78,14 +78,14 @@ Budget decides the first cut, not the final pick. Don't skip the cost columns, b
 
 By team type:
 
-| Team type | Best pick | Why | Starting price |
+| Team type | Best pick | Why | Starting price (USD) |
 |---|---|---|---|
 | Small accounting or bookkeeping firm | Aqqrue | Built for accounting firms, with close checklist import and QuickBooks Online sync | $299 a month (Solo) |
 | In-house team that wants to start small | Ramp | Free plan and Plus plan both listed, with cards, expenses and bill pay | Free, or $15 per user per month on Plus |
 | Treasury team | Trovata | Cash positioning and forecasts; the Base Package covers one bank and 100 accounts | $24,000 a year, flat |
 | FP&A team across many systems | Datarails | Connects to more than 600 systems and data sources | Quote only |
-| Planning and close team | Planful | Planning and close in one system | No price shown |
-| Accounts payable team | Vic.ai | Invoice capture, PO matching and Autopilot for coding and approvals | No price shown |
+| Planning and close team | Planful | Planning and close in one system | Not published |
+| Accounts payable team | Vic.ai | Invoice capture, PO matching and Autopilot for coding and approvals | Not published |
 
 ## How we evaluate AI agents for finance vendors
 
@@ -109,16 +109,16 @@ Opinions could not be scored, so the order below rests on the other six criteria
 
 ## Side-by-side comparison
 
-| Tool | Best for | Starting price | Free trial | G2 rating and review count |
+| Tool | Best for | Starting price (USD) | Free trial | G2 rating and review count |
 |---|---|---|---|---|
 | Ramp | Card, spend and AP on one platform | Free; Plus $15 per user per month | Not stated on the page we checked | Not read |
-| Planful | Planning and close in one system | No price shown | None stated | Not read |
+| Planful | Planning and close in one system | Not published | None stated | Not read |
 | Datarails | FP&A teams consolidating many systems | Quote only | None stated | Not read |
 | Trovata | Treasury and cash visibility | $24,000 a year, flat | None stated | Not read |
-| Vic.ai | Invoice processing and AP | No price shown | None stated | Not read |
+| Vic.ai | Invoice processing and AP | Not published | None stated | Not read |
 | Aqqrue | Small accounting firms | $299 a month, Solo | None stated | Not read |
-| BlueCopa | Reconciliation for high-volume businesses | No price shown | None stated | Not read |
-| Stampli | AP teams with complex ERPs | No price shown | None stated | Not read |
+| BlueCopa | Reconciliation for high-volume businesses | Not published | None stated | Not read |
+| Stampli | AP teams with complex ERPs | Not published | None stated | Not read |
 
 G2 ratings are missing for every tool, because G2 blocked our reads. Free trial status comes only from each vendor's pricing page. Use this table to narrow your list, not to decide. It's a starting point, not a verdict.
 
@@ -169,7 +169,7 @@ The status checks above come from Ramp's product and security pages.
 
 Integrations: the integrations page lists 133, and its FAQ says 200 or more. Named examples include QuickBooks Online, Xero, NetSuite, Sage Intacct and Workday.
 
-| Plan | Price | Best for |
+| Plan | Price (USD) | Best for |
 |---|---|---|
 | Free | $0 per user per month | Smaller teams |
 | Plus | $15 per user per month, plus a platform fee by team size | Teams automating with AI |
@@ -213,7 +213,7 @@ The status checks above come from Planful's product and trust pages.
 
 Integrations: the integrations page names SAP, NetSuite, Oracle, Microsoft Dynamics 365, QuickBooks, Acumatica, Sage Intacct, Workday, Salesforce, Snowflake and Power BI.
 
-| Plan | Price | Best for |
+| Plan | Price (USD) | Best for |
 |---|---|---|
 | Tiers | None shown on 2026-12-31 | Not stated |
 | Free plan or trial | None stated | Not stated |
@@ -258,7 +258,7 @@ The status checks above come from Datarails' product, pricing and trust pages.
 
 Integrations: the integrations page names more than 600 systems, including NetSuite, QuickBooks, Sage Intacct, Business Central, Salesforce, Xero, Snowflake, Workday and Ramp.
 
-| Plan | Price | Best for |
+| Plan | Price (USD) | Best for |
 |---|---|---|
 | Professional | Quote only | Two users and one integration |
 | Premium | Quote only | Five users and two integrations |
@@ -303,10 +303,10 @@ The status checks above come from Trovata's pricing and security pages.
 
 Integrations: the integrations page names NetSuite, Oracle, FloQast, SAP, Yardi, Blackline and Workday, plus bank connections.
 
-| Plan | Price | Best for |
+| Plan | Price (USD) | Best for |
 |---|---|---|
 | Base Package | $24,000 a year, flat | One bank, 100 accounts, 10 users |
-| Trovata TMS | No price shown; contact sales | Treasury teams with complex workflows |
+| Trovata TMS | Not published; contact sales | Treasury teams with complex workflows |
 | Add-ons | Contact sales | More users, banks or accounts |
 
 Trovata's Base Package is annual, and the page says multi-year contracts get discounts.
@@ -348,11 +348,11 @@ The status checks above come from Vic.ai's product and trust pages.
 
 Integrations: the ERP integrations page names Oracle, Microsoft, Coupa, SAP ECC and S/4HANA, Sage, Workday and Viewpoint Vista, and it says it has an open API.
 
-| Plan | Price | Best for |
+| Plan | Price (USD) | Best for |
 |---|---|---|
-| Standard Analytics | No price shown | Not stated |
-| Advanced Analytics | No price shown | Not stated |
-| Premium Analytics | No price shown | Not stated |
+| Standard Analytics | Not published | Not stated |
+| Advanced Analytics | Not published | Not stated |
+| Premium Analytics | Not published | Not stated |
 
 The page names three analytics tiers but gives no prices for them.
 
@@ -392,7 +392,7 @@ The status checks above come from Aqqrue's product and security pages.
 
 Integrations: the homepage names QuickBooks Online, Square, Stripe, Ramp and Brex, and says the list includes dozens more. Custom integrations come only with Enterprise.
 
-| Plan | Price | Best for |
+| Plan | Price (USD) | Best for |
 |---|---|---|
 | Solo | $299 a month, or $254 a month billed yearly | Independent accountants and bookkeepers |
 | Team | $599 a month, or $509 a month billed yearly | Teams with up to 40 entities |
@@ -438,9 +438,9 @@ The status checks above come from BlueCopa's homepage, product and security page
 
 Integrations: the integrations page names Xero, NetSuite, Zoho Books, QuickBooks, Sage Intacct, SAP, Stripe, Square, Salesforce, Workday, Snowflake and Power BI, among more than 200 connectors.
 
-| Plan | Price | Best for |
+| Plan | Price (USD) | Best for |
 |---|---|---|
-| All plans | No price shown on 2026-12-31 | Not stated |
+| All plans | Not published on 2026-12-31 | Not stated |
 | Free plan or trial | None stated | Not stated |
 | Contact | Book a demo | Not stated |
 
@@ -482,9 +482,9 @@ The status checks above come from Stampli's product and footer pages.
 
 Integrations: the ERP page says it connects to more than 70 cloud and on-premises ERPs, and it names Oracle, Sage Intacct, NetSuite, Dynamics 365, SAP S/4HANA, Workday, Yardi and QuickBooks Online.
 
-| Plan | Price | Best for |
+| Plan | Price (USD) | Best for |
 |---|---|---|
-| All plans | No price shown on 2026-12-31 | Not stated |
+| All plans | Not published on 2026-12-31 | Not stated |
 | Free plan or trial | None stated | Not stated |
 | Contact | Contact sales | Not stated |
 
@@ -510,7 +510,7 @@ We didn't count review themes. G2 and Capterra blocked our reads, so the review 
 | Ramp, Plus, before the platform fee | $75 a month | $150 a month | $375 a month |
 | Aqqrue, Team plan | $599 a month | $849 a month | $1,599 a month |
 | Trovata, Base Package | $24,000 a year | $24,000 a year | $24,000 a year |
-| Planful, Datarails, Vic.ai, BlueCopa, Stampli | No price shown | No price shown | No price shown |
+| Planful, Datarails, Vic.ai, BlueCopa, Stampli | Not published | Not published | Not published |
 
 Only three vendors show a cost you can compare at each size. Trovata's flat price covers up to 10 users, so it is not a fit for a larger team without a quote. Aqqrue costs less to start but rises with every added user. Ramp has the lowest listed seat price of the three at small sizes, before its platform fee, but the platform fee makes its true total unknown.
 
