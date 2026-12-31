@@ -1,10 +1,16 @@
 {{ define "main" }}
 <div class="wrap read">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ "/" | relURL }}">Home</a> / {{ with .Section }}<a href="{{ "/" | relURL }}{{ . }}/">{{ if eq . "ai-agents" }}AI Agents{{ else if eq . "saas-products" }}SaaS Products{{ else }}{{ . | title }}{{ end }}</a> / {{ end }}{{ .Title }}</nav>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="{{ "/" | relURL }}">Home</a> /
+    {{ with .Section }}<a href="{{ "/" | relURL }}{{ . }}/">{{ if eq . "ai-agents" }}AI Agents{{ else if eq . "saas-products" }}SaaS Products{{ else }}{{ . | title }}{{ end }}</a> /{{ end }}
+    <span aria-current="page">{{ .Title }}</span>
+  </nav>
   <article>
     <h1>{{ .Title }}</h1>
     {{ with .Date }}<p class="meta">Published {{ .Format "2 January 2006" }}</p>{{ end }}
+    {{ with .Params.pricesCheckedOn }}<p class="meta">Prices last checked {{ dateFormat "2 January 2006" . }}</p>{{ end }}
     {{ .Content }}
+    <p class="back"><a href="{{ "/ai-agents/" | relURL }}">&larr; All AI agent guides</a></p>
   </article>
 </div>
 {{ end }}

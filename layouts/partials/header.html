@@ -1,10 +1,10 @@
 <header class="site-header" id="top">
   <div class="wrap bar">
     <a class="brand" href="{{ "/" | relURL }}">AI Agents <span>Digest</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" onclick="var h=this.closest('.site-header');var o=h.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav-links" id="site-nav" aria-label="Main">
       {{ range .Site.Menus.main }}
-        <a href="{{ .URL | relURL }}"{{ if eq $.RelPermalink .URL }} aria-current="page"{{ end }}>{{ .Name }}</a>
+        <a href="{{ .URL | relURL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ else if $.HasMenuCurrent "main" . }} aria-current="true"{{ end }}>{{ .Name }}</a>
       {{ end }}
     </nav>
   </div>

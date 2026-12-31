@@ -1,47 +1,57 @@
 {{ define "main" }}
-<section class="hero">
+<section class="hero" aria-labelledby="home-title">
   <div class="wrap">
+    <h1 id="home-title">Find the AI agent that fits your job.</h1>
     <p class="eyebrow">Guides for business teams</p>
-    <h1>Find the AI agent that fits your job.</h1>
     <p class="lead">{{ .Site.Params.description }}</p>
   </div>
 </section>
 
 <div class="wrap">
-  <div class="section-head">
-    <h2>Browse by function</h2>
-  </div>
-  <ul class="cards">
+  <section aria-labelledby="browse-title">
+    <div class="section-head">
+      <h2 id="browse-title">Browse by function</h2>
+    </div>
+    {{ $cats := slice }}
     {{ range .Site.Params.categories }}
       {{ $term := $.Site.Taxonomies.categories.Get .name }}
       {{ if $term }}
-      <li>
-        <a class="card" href="{{ (printf "categories/%s/" (urlize .name)) | relURL }}">
-          <strong>{{ .name }}</strong>
-          <p>{{ .description }}</p>
-        </a>
-      </li>
+        {{ $cats = $cats | append . }}
+      {{ else }}
+        {{ warnf "category %q has no published pages" .name }}
       {{ end }}
     {{ end }}
-  </ul>
+    <ul class="cards">
+      {{ range $cats }}
+      <li>
+        <div class="card">
+          <h3 class="card-title"><a href="{{ (printf "categories/%s/" (urlize .name)) | relURL }}">{{ .name }}</a></h3>
+          <p>{{ .description }}</p>
+        </div>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
 
-  <div class="section-head">
-    <h2>Latest AI agent guides</h2>
-    <a href="{{ "/ai-agents/" | relURL }}">All guides</a>
-  </div>
-  {{ $latest := where .Site.RegularPages "Section" "ai-agents" }}
-  {{ if $latest }}
-  <ul class="post-list">
-    {{ range first 10 $latest }}
-    <li>
-      <a class="title" href="{{ .RelPermalink }}">{{ .Title }}</a>
-      {{ with .Date }}<span class="meta"> · {{ .Format "2 Jan 2006" }}</span>{{ end }}
-      <p>{{ .Description }}</p>
-    </li>
+  <section aria-labelledby="latest-title">
+    <div class="section-head">
+      <h2 id="latest-title">Latest AI agent guides</h2>
+      <a href="{{ "/ai-agents/" | relURL }}">All AI agent guides</a>
+    </div>
+    {{ $latest := where .Site.RegularPages "Section" "ai-agents" }}
+    {{ if $latest }}
+    <ul class="post-list">
+      {{ range first 10 ($latest.ByDate.Reverse) }}
+      <li>
+        <h3 class="post-title"><a class="title" href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        {{ with .Date }}<span class="meta">Published {{ .Format "2 Jan 2006" }}</span>{{ end }}
+        {{ with .Description }}<p>{{ . }}</p>{{ end }}
+      </li>
+      {{ end }}
+    </ul>
+    {{ else }}
+    <p class="empty">No guides published yet.</p>
     {{ end }}
-  </ul>
-  {{ else }}
-  <p class="empty">No guides published yet.</p>
-  {{ end }}
+  </section>
 </div>
 {{ end }}

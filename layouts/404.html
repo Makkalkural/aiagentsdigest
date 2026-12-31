@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="wrap read">
+  <h1>Page not found</h1>
+  <p class="page-lede">The page you were looking for has moved or does not exist.</p>
+  <ul>
+    <li><a href="{{ "/" | relURL }}">Home</a></li>
+    <li><a href="{{ "/ai-agents/" | relURL }}">AI agent guides</a></li>
+    <li><a href="{{ "/categories/" | relURL }}">Browse by function</a></li>
+    <li><a href="{{ "/methodology/" | relURL }}">Methodology</a></li>
+  </ul>
+</div>
+{{ end }}

@@ -1,6 +1,8 @@
 ---
 title: "Methodology"
 description: "How AI Agents Digest chooses, checks and ranks the AI agent tools in its listicles."
+build:
+  list: never
 ---
 
 **Status: draft. This page describes how we will work. Only publish it once each step is actually done for the tools on the page.**

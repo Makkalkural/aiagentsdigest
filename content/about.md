@@ -1,6 +1,8 @@
 ---
 title: "About"
 description: "AI Agents Digest publishes practical guides to AI agents for business teams, by function."
+build:
+  list: never
 ---
 
 AI Agents Digest helps business teams find AI agents that fit a specific job. We cover eleven functions: procurement, finance, marketing, cybersecurity, enterprise operations, healthcare, HR, logistics, project management, QA testing and video editing.
