@@ -136,3 +136,10 @@ article table, .table-wrap table { display: table; }
   article table, .table-wrap table { display: table; overflow: visible; width: 100%; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* filter tabs for the picks section */
+.filter-tabs { display: inline-flex; flex-wrap: wrap; gap: .25rem; background: var(--wash); border: 1px solid var(--line); border-radius: 999px; padding: .25rem; margin: .5rem 0 1rem; }
+.filter-tab { font: inherit; font-size: .92rem; border: 0; background: transparent; color: var(--ink-soft); padding: .45rem .9rem; border-radius: 999px; cursor: pointer; min-height: 40px; }
+.filter-tab.on { background: var(--paper); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.12); font-weight: 650; }
+.filter-tab:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+[hidden] { display: none !important; }

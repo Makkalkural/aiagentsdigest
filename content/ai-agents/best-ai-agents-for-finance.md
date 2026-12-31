@@ -12,6 +12,8 @@ The best AI agents for finance depend on the job you need done: card spend and p
 
 ## Short answer
 
+**In one line:** Ramp for cards and bills, Trovata for cash, Vic.ai for invoices, Planful for planning, Datarails for FP&A across many systems, and Aqqrue for small accounting firms.
+
 Start with the job, not the brand. Most finance teams buy an agent for one of four reasons, and you'll probably recognize yours. Pick the line that matches your biggest problem, and don't overthink it.
 
 - If you want card spend, bills and expenses on one platform, pick Ramp. Its Plus plan is $15 per user per month, plus a platform fee (read December 31, 2026).
@@ -37,6 +39,8 @@ These lines aren't the final ranking. The ranking comes later, and it uses seven
 8. Best for AP teams with complex ERP setups, because it names more than 70 ERPs. Price: no price shown.
 
 ## Picks by team size, use case and budget
+
+**Price basis:** list prices from each vendor's pricing page, in US dollars, before tax. Monthly and yearly figures are labelled.
 
 Team size and budget change the answer more than any feature list, and you'll see that below. The tables use only numbers from the pages we read. Where a vendor shows no price, we say so and don't guess.
 
