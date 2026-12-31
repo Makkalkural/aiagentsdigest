@@ -90,3 +90,45 @@ article code { font-size: .9em; background: var(--wash); padding: .1em .3em; bor
 .site-footer nav { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; }
 .site-footer a { color: var(--ink-soft); }
 .site-footer p { margin: .6rem 0 0; }
+
+/* accessibility and reading fixes */
+html { scroll-padding-top: 5rem; }
+.skip-link { position: absolute; left: .75rem; top: -3rem; background: var(--ink); color: var(--paper); padding: .5rem .8rem; border-radius: 6px; z-index: 20; }
+.skip-link:focus { top: .75rem; }
+a:focus-visible, .card a:focus-visible, .menu-toggle:focus-visible, .skip-link:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+.card { border-color: #7d8393; background: var(--paper); }
+.card-title { font-size: 1.05rem; margin: 0 0 .3rem; }
+.card-title a { color: var(--ink); }
+.card-title a::after { content: ""; position: absolute; inset: 0; }
+.card { position: relative; }
+.post-title { font-size: 1.05rem; margin: 0 0 .2rem; }
+.post-title a { color: var(--ink); }
+.back { margin-top: 2.5rem; }
+.menu-toggle { border-color: #7d8393; min-height: 44px; min-width: 44px; }
+.nav-links a { padding: .6rem 0; }
+@media (max-width: 760px) {
+  .nav-links a { display: block; }
+  .site-header.open .nav-links { max-height: calc(100vh - 4rem); overflow-y: auto; }
+}
+article table, .table-wrap table { display: table; }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1rem 0 1.5rem; }
+.table-wrap table { margin: 0; }
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ink: #e8eaf0; --ink-soft: #b9bfcc; --muted: #9ca3b2;
+    --paper: #111318; --wash: #1a1d25; --line: #2c3040;
+    --brand: #7fa6ff; --brand-ink: #a9c3ff; --accent: #4fd1ad;
+  }
+  body { background: var(--paper); }
+  .site-header, .card { background: var(--paper); }
+}
+@media print {
+  .site-header, .skip-link, .menu-toggle, .nav-links, .crumbs, .site-footer nav { display: none !important; }
+  .site-header { position: static; }
+  main { min-height: 0; padding: 0; }
+  body { font-size: 11pt; background: #fff; color: #000; }
+  article a[href^="http"]:not([href*="aiagentsdigest.com"])::after { content: " (" attr(href) ")"; font-size: .85em; }
+  article table, .table-wrap table { display: table; overflow: visible; width: 100%; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

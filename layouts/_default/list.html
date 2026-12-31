@@ -6,16 +6,16 @@
   {{ $pages := .Pages }}
   {{ if $pages }}
   <ul class="post-list">
-    {{ range $pages }}
+    {{ range $pages.ByDate.Reverse }}
     <li>
-      <a class="title" href="{{ .RelPermalink }}">{{ .Title }}</a>
-      {{ with .Date }}<span class="meta"> · {{ .Format "2 Jan 2006" }}</span>{{ end }}
-      <p>{{ .Description }}</p>
+      <h2 class="post-title"><a class="title" href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      {{ with .Date }}<span class="meta">Published {{ .Format "2 Jan 2006" }}</span>{{ end }}
+      {{ with .Description }}<p>{{ . }}</p>{{ end }}
     </li>
     {{ end }}
   </ul>
   {{ else }}
-  <p class="empty">Nothing published here yet.</p>
+  <p class="empty">Nothing published here yet. <a href="{{ "/ai-agents/" | relURL }}">Browse the AI agent guides</a>.</p>
   {{ end }}
 </div>
 {{ end }}

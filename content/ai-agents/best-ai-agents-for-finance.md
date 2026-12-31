@@ -2,6 +2,7 @@
 title: "Best AI Agents for Finance Teams in 2027: Compared by Team Size, Use Case and Budget"
 description: "Compare eight AI agents for finance teams on price, features, integrations, security and setup, using vendor pages read on December 31, 2026."
 date: 2026-12-31
+pricesCheckedOn: 2026-12-31
 draft: false
 categories: ["AI Agents for Finance"]
 aliases: ["/listicles/best-ai-agents-for-finance/"]
@@ -269,7 +270,7 @@ Trovata ranks fourth. It is the only vendor here with a flat annual price on its
 
 Pick it if you need cash positioning and forecasts across many banks and entities. Skip it if you need a price for more than 10 users, because those need a quote.
 
-What it costs you: $24,000 a year at 5, 10 or 25 seats, because the Base Package is flat.
+What it costs you: $24,000 a year, flat. The Base Package covers one bank and up to 10 users; more users need a quote.
 
 | Item | Status |
 |---|---|
@@ -355,7 +356,7 @@ Reviews: we didn't count what reviewers complain about, because G2 and Capterra 
 
 Best for small accounting firms and solo bookkeepers. G2 rating: not read. Review count: not read. Date read: December 31, 2026.
 
-Aqqrue ranks sixth. It is built for accounting firms, not in-house finance teams, and its pages say so. It shows four tiers with prices, and its security page lists SOC 2 Type II, ISO 27001, GDPR and HIPAA.
+Aqqrue ranks sixth. It is built for accounting firms, not in-house finance teams, and its pages say so. It shows three tiers with prices, and Enterprise is custom, and its security page lists SOC 2 Type II, ISO 27001, GDPR and HIPAA.
 
 Pick it if you run a small accounting firm or a bookkeeping practice and want the work done for you. Skip it if you are an in-house finance team, because the product is aimed at firms.
 
@@ -386,7 +387,7 @@ Integrations: the homepage names QuickBooks Online, Square, Stripe, Ramp and Bre
 The pricing page shows the same platform on every tier. Plans differ by entity count, user count and support.
 
 What's great:
-- Four tiers show prices.
+- Three tiers show prices, and Enterprise is custom.
 - Its security page names SOC 2 Type II, ISO 27001, GDPR and HIPAA.
 - It syncs with QuickBooks Online and can import three years of data.
 
@@ -496,7 +497,7 @@ We didn't count review themes. G2 and Capterra blocked our reads, so the review 
 | Trovata, Base Package | $24,000 a year | $24,000 a year | $24,000 a year |
 | Planful, Datarails, Vic.ai, BlueCopa, Stampli | No price shown | No price shown | No price shown |
 
-Only three vendors show a cost you can compare at each size. Trovata costs the same at 5 and 25 seats, so it suits a larger team. Aqqrue costs less to start but rises with every added user. Ramp is the cheapest of the three at small sizes, but the platform fee makes its true total unknown.
+Only three vendors show a cost you can compare at each size. Trovata's flat price covers up to 10 users, so it is not a fit for a larger team without a quote. Aqqrue costs less to start but rises with every added user. Ramp is the cheapest of the three at small sizes, but the platform fee makes its true total unknown.
 
 ## Best AI agents for finance we didn't rank, and why
 

@@ -1,6 +1,8 @@
 ---
 title: "Editorial Team"
 description: "Who writes and checks AI Agents Digest, and what they have worked on."
+build:
+  list: never
 ---
 
 ## Priyanka
