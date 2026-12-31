@@ -125,7 +125,7 @@ article table, .table-wrap table { display: table; }
   :root:not([data-theme="light"]) {
     --ink: #e8eaf0; --ink-soft: #b9bfcc; --muted: #9ca3b2;
     --paper: #111318; --wash: #1a1d25; --line: #2c3040;
-    --brand: #7fa6ff; --brand-ink: #a9c3ff; --accent: #4fd1ad;
+    --brand: #7fa6ff; --brand-ink: #a9c3ff; --accent: #4fd1ad; --focus: #0cc6f1;
   }
   body { background: var(--paper); }
   .site-header, .card { background: var(--paper); }
